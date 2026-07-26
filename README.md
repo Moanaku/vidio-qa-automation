@@ -1,6 +1,6 @@
 # Vidio QA Automation
 
-Automated end-to-end testing suite untuk website [vidio.com](https://www.vidio.com), dibuat menggunakan Python, Pytest, dan Playwright. Project ini disusun sebagai portfolio untuk peran **QA Engineer / Engineering Intern (QA)**.
+Automated end-to-end testing suite untuk website vidio.com, dibuat menggunakan Python, Pytest, dan Playwright. Project ini disusun sebagai portfolio untuk peran QA Engineer / Engineering Intern (QA).
 
 ## Test Coverage
 
@@ -14,6 +14,7 @@ Automated end-to-end testing suite untuk website [vidio.com](https://www.vidio.c
 | TC-06 | Footer tampil setelah halaman fully loaded |
 
 ## Tech Stack
+
 - Python 3.12
 - Pytest
 - Playwright (sync API)
@@ -35,25 +36,12 @@ pytest -v
 
 ## Continuous Integration
 
-Setiap push/PR ke branch `main` otomatis menjalankan seluruh test suite via GitHub Actions (`.github/workflows/qa-tests.yml`). Hasil laporan HTML tersimpan sebagai artifact yang bisa diunduh dari tab **Actions**.
+Setiap push/PR ke branch main otomatis menjalankan seluruh test suite via GitHub Actions (`.github/workflows/qa-tests.yml`). Hasil laporan HTML tersimpan sebagai artifact yang bisa diunduh dari tab Actions.
+
+## Dokumentasi
+
+Folder `docs/` berisi dokumentasi pendukung proses QA:
+- `test_cases.md` — daftar test case beserta skenario dan expected result
+- `bug_report.md` — contoh laporan bug yang ditemukan selama proses testing
 
 ## Struktur Project
-
-```
-vidio-qa-automation/
-├── pages/
-│   ├── base_page.py
-│   └── home_page.py
-├── tests/
-│   └── test_home.py
-├── reports/
-│   └── report.html
-├── .github/workflows/
-│   └── qa-tests.yml
-├── conftest.py
-├── pytest.ini
-└── requirements.txt
-```
-
-## Catatan
-Beberapa selector (nama tombol/link) disusun berdasarkan pola umum UI Vidio dan mungkin perlu disesuaikan jika ada perubahan pada struktur halaman.
