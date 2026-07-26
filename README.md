@@ -5,10 +5,10 @@ Automated end-to-end testing suite untuk website [vidio.com](https://www.vidio.c
 ## Test Coverage
 
 | Test Case | Deskripsi |
-|---|---|
+|-----------|-----------|
 | TC-01 | Homepage berhasil dimuat & judul halaman sesuai |
 | TC-02 | Fungsionalitas pencarian keyword "Live TV" |
-| TC-03 | Tampilan responsif pada viewport mobile (360x640) |
+| TC-03 | Verifikasi redirect otomatis ke versi mobile (m.vidio.com) saat diakses dari viewport mobile (360x640) |
 | TC-04 | Navigasi ke halaman kategori "Series" |
 | TC-05 | Tombol login/masuk tampil di homepage |
 | TC-06 | Footer tampil setelah halaman fully loaded |
